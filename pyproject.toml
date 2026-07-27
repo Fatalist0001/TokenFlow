@@ -1,0 +1,8 @@
+[project]
+name = "tokenflow"
+version = "0.1.0"
+description = "Streaming token-to-execution runtime for LLM-generated code"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
